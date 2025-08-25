@@ -8,8 +8,8 @@
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
-  background: #f9f9f9;
-  color: #333;
+  background: #222831;
+  color: #DFD0B8;
   padding: 20px;
 }
 
@@ -26,7 +26,7 @@ header h1 {
 nav a {
   margin: 0 10px;
   text-decoration: none;
-  color: #555;
+  color: #948979;
   font-weight: bold;
 }
 
@@ -40,7 +40,7 @@ nav a:hover {
 }
 
 article {
-  background: #fff;
+  background: #393E46;
   padding: 20px;
   margin-bottom: 20px;
   border-radius: 8px;
@@ -49,16 +49,13 @@ article {
 
 article h2 {
   margin-bottom: 10px;
-  color: #222;
+  color: #948979;
 }
 
 article p {
   margin-bottom: 10px;
 }
 
-footer {
-  text-align: center;
-  margin-top: 40px;
-  font-size: 0.9rem;
-  color: #666;
+a {
+   color: #948979;
 }
