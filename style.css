@@ -68,3 +68,12 @@ a:hover {
    color: #71695b;
    cursor: pointer;
 }
+
+img {
+  border-radius: 10px;
+  transition: transform .2s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
