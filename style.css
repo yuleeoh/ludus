@@ -85,3 +85,31 @@ img {
 img:hover {
   transform: scale(1.05);
 }
+
+.about-container {
+  max-width: 750px;
+  margin: 0 auto;
+  background: #393E46;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.about-container h2 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: #948979;
+}
+
+.about-container p {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+}
+
+.about-container img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
